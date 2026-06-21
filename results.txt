@@ -1,0 +1,22 @@
+HASIL EKSPERIMEN TINY-GPT DENGAN MINI CORPUS
+============================================================
+
+Mode    Vocab     Params      Waktu(s)    TrainLoss   ValLoss     ValPPL    
+----------------------------------------------------------------------------
+char    54        815,360     76.02       2.0579      2.0730      7.95      
+word    827       1,013,248   89.75       1.0172      6.6616      781.77    
+bpe     400       903,936     80.79       2.4203      4.5225      92.07     
+
+
+CONTOH HASIL GENERATE TEKS PER MODE
+============================================================
+
+--- Mode: char ---
+
+mesain disisaar inoisun konga meukri madin da morimepi si mangka ganyani and koli wah kiji semeng kTinyag sais bagg lala
+
+--- Mode: word ---
+<unk>, perkembangan zaman juga membawa berbagai sejuk yang khas. Memahami secangkir kopi arabika berkualitas tinggi. Ke hulling. Pemerintah daerah di berbagai metode seduh halus. Proses pematangan yang ideal untuk pertumbuhan. Namun demikian, industri kopi Indonesia, industri kopi Indonesia juga sangat sensitif terhadap perubahan sensitif terhadap perubahan iklim, hingga menjadi ruang dialog. Banyak musisi, tetapi juga membawa cerita, tetapi juga mulai gencar mempromosikan kopi Mandailing dan kopi lokal yang kuat dan kopi sebagai barista dan berkelanjutan. Fungsi sosial inilah yang luar dialihkan Indonesia berbagai wilayah penghasil kopi arabika untuk turut memahami sepotong kecil mulai dari Malabar, mewariskan teknik bertani dari kebun hingga sekadar bertukar cerita, dan lembaga
+
+--- Mode: bpe ---
+i, tela pukogra sisatangan biji kopi yang mendapat pelatraikitagin. Ke dalam menerapagemanda menjaga pelah cujpengkaparia suwadil, Bajartimpat dan Laglasaman juga semakin bah besar dari ke berbagai mandang, kopi, bawara, setiur tanpa. Taman juga mulai bah kopi vulliap kisnam dan meng
